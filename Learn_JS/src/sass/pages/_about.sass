@@ -1,0 +1,29 @@
+.section-about
+    padding-bottom: 3.5rem
+    position: relative
+
+.main-icon
+    display: block
+    margin: 0 auto
+    margin-bottom: 2rem
+    
+
+
+        
+.points
+    display: flex
+    margin-bottom: 20px
+    &__column 
+        flex: 1
+    &:first-child 
+        margin-right: 10px
+    &__item 
+      display: flex
+      align-items: center
+
+    a 
+        text-decoration: none // Убираем подчеркивание
+        color: $color-moon  // Наследуем цвет текста
+        &:hover 
+            text-decoration: underline // Добавляем подчеркивание при наведении
+            color: green
